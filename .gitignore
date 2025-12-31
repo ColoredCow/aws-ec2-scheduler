@@ -1,0 +1,18 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.backup
+*.log
+
+# Lambda build
+build/
+lambda/__pycache__/
+
+# OS files
+.DS_Store
+
+# Payload files
+*payload.json
+response.json
