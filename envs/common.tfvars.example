@@ -8,12 +8,12 @@ tags = {
   CostCenter  = "DevOps"
 }
 
-# Terraform backend
+# ===== Terraform backend =====
 s3_bucket       = "coloredcow-devops-aws-bucket"
 dynamodb_table  = "terraform-locks"
 s3_key          = "ec2-office-hours-scheduler/terraform.tfstate"
 
-# Google Chat webhook
+# ===== Google Chat webhook =====
 google_chat_webhook=
 
 # Scheduler configuration (UTC)
