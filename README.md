@@ -56,7 +56,7 @@ For more detailed instructions, please refer to the `docs/` folder:
 ## 5. Logging & Monitoring
 
 - Lambda logs are available in **CloudWatch Logs** under `/aws/lambda/ec2-office-hours-scheduler`  
-- EventBridge triggers are set up for start (09:00 IST) and stop (20:00 IST)  
+- EventBridge triggers are set up for start (09:00 IST) and stop (20:00 IST) - (Based on the time added in the envs/common.tfvars)
 - Google Chat notifications provide immediate feedback on actions taken  
 
 ---
