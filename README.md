@@ -10,7 +10,7 @@ This project automates the **start and stop of EC2 instances** based on office h
 - Sends notifications to a **Google Chat channel** when instances are started or stopped  
 - Uses Terraform for infrastructure as code and manages Lambda, EventBridge rules, IAM roles, and backend state
 
----
+- [High Level Architecture](docs/architecture.md) 
 
 ## 2. Pre-requisites
 

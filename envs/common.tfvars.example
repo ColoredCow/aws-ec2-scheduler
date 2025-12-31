@@ -1,0 +1,31 @@
+aws_region = "ap-south-1"
+aws_profile = "coloredcow"
+
+# ===== Global tags =====
+tags = {
+  Project     = "ec2-office-hours-scheduler"
+  Owner       = "ColoredCow-DevOps"
+  CostCenter  = "DevOps"
+}
+
+# Terraform backend
+s3_bucket       = "coloredcow-devops-aws-bucket"
+dynamodb_table  = "terraform-locks"
+s3_key          = "ec2-office-hours-scheduler/terraform.tfstate"
+
+# Google Chat webhook
+google_chat_webhook=
+
+# Scheduler configuration (UTC)
+start_hour_utc = 3   # 09:00 IST
+start_min_utc  = 30
+stop_hour_utc  = 14  # 20:00 IST
+stop_min_utc   = 30
+schedule_days  = "MON-SAT"
+
+
+
+# ===== Tag-based filtering =====
+schedule_tag_key   = "AutoSchedule"
+schedule_tag_value = "OfficeHours"
+skip_environment = "prod"
