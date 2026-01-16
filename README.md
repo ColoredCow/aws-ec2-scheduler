@@ -47,7 +47,7 @@ Before setting up this project, ensure you have:
 - **S3 bucket created** for Terraform backend, e.g.:  
   `coloredcow-devops-aws-bucket` (we will use folder `ec2-office-hours-scheduler/` inside this bucket)  
 - Terraform v1.5+  
-- AWS CLI v2 with a named profile (`coloredcow`)  
+- AWS CLI v2 with a named profile (`coloredcow` or your project name)  
 - Python 3.12+ (for Lambda function)  
 - macOS (or Linux) terminal  
 - Google Chat room with a Webhook URL  
