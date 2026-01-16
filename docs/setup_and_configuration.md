@@ -9,12 +9,13 @@
   ```
 
 ### 2. Configure AWS CLI
-- This project requires AWS credentials to provision and manage infrastructure resources.
-- Configure an AWS CLI profile that Terraform and supporting scripts will use.
-- You may choose any profile name that fits your setup; just ensure the same profile name is used consistently across Terraform, scripts, and CLI commands.
+- This project requires AWS credentials to manage infrastructure.
+- Configure an AWS CLI profile to be used consistently across Terraform, scripts, and CLI commands.
+`coloredcow` is used below as an example profile name.
 ```bash
 aws configure --profile coloredcow
 ```
+> Ensure the same profile name is used throughout the project.
 
 ### 3. Ensure S3 Bucket Exists
 

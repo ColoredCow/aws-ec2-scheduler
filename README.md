@@ -11,7 +11,31 @@ This project automates the **start and stop of EC2 instances** based on office h
 - Uses Terraform for infrastructure as code and manages Lambda, EventBridge rules, IAM roles, and backend state
 
 #### High level architecture details
-- [High Level Architecture](docs/architecture.md) 
+
+**Application Workflow**
+- This flow represents what happens during periodic operations when the scheduler runs.
+
+```mermaid
+flowchart LR
+    EventBridgeStart[EventBridge Rule<br/>Start @ 09:00 IST]
+    EventBridgeStop[EventBridge Rule<br/>Stop @ 20:00 IST]
+
+    Lambda[Lambda Function<br/>ec2-office-hours-scheduler]
+
+    EC2[EC2 Instances<br/>Tag: AutoSchedule=OfficeHours]
+    CloudWatch[CloudWatch Logs]
+    GoogleChat[Google Chat Channel]
+
+    EventBridgeStart -->|invoke| Lambda
+    EventBridgeStop -->|invoke| Lambda
+
+    Lambda -->|start / stop| EC2
+    Lambda -->|logs| CloudWatch
+    Lambda -->|status notification| GoogleChat
+
+```
+
+- Please find the further [Detailed Architecture & Documentation](docs/architecture.md)
 
 --- 
 

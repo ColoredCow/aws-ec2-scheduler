@@ -5,9 +5,9 @@ This project is divided into two clear perspectives:
 2. Development & Infrastructure Workflow – how the system is provisioned and managed.
 
 ### Application Workflow (Runtime)
-- This flow represents what happens during daily operations when the scheduler runs.
+- This flow represents what happens during periodic operations when the scheduler runs.
 
-```mmd
+```mermaid
 flowchart LR
     EventBridgeStart[EventBridge Rule<br/>Start @ 09:00 IST]
     EventBridgeStop[EventBridge Rule<br/>Stop @ 20:00 IST]
@@ -38,7 +38,7 @@ flowchart LR
 
 - This flow explains how the infrastructure is created, configured, and maintained.
 
-```mmd
+```mermaid
 flowchart TB
     Dev[Developer / DevOps Engineer]
 
