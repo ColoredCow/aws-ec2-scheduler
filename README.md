@@ -91,3 +91,11 @@ For more detailed instructions, please refer to the `docs/` folder:
 - Updating schedules → modify EventBridge cron expressions in Terraform  
 - Skipping production instances → controlled via `SKIP_ENVIRONMENT`  
 - Scripts can be integrated into CI/CD pipelines
+
+---
+
+## 7. DevOps Learnings
+
+This repo is a DevOps spoke of [`ColoredCow/coloredcow-devops`](https://github.com/ColoredCow/coloredcow-devops) — the hub that consolidates what the fleet teaches. Project-specific DevOps learnings (and the patterns harvested up to the hub) live in [`DEVOPS_LEARNINGS.md`](DEVOPS_LEARNINGS.md).
+
+**When you complete work that teaches a DevOps-function lesson** — a new cost lever, a safety guard, a scoping decision, a capability gained or a gap found — record one line there *in the same change* as the work (backward-integration: extract from work done, never pre-write). Tag it **specific** (stays here) or **generic** (also flagged for harvest to the hub). **No secrets** — no webhook URL, bucket/region, account or instance IDs; teach the pattern, not the asset. See the file's header for the full ritual.
