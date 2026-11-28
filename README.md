@@ -94,6 +94,21 @@ For more detailed instructions, please refer to the `docs/` folder:
 
 ---
 
+## DevOps standards — read before you change
+
+This repo follows the DevOps hub's standards in [`coloredcow-devops/baselines/`](https://github.com/ColoredCow/coloredcow-devops/tree/main/baselines) (the hub is private to the ColoredCow GitHub org). Lessons flow up from here (section 7, below); the standards flow back down.
+
+**Before working in an area, read its hub page** and follow it, or say in the PR why not:
+
+| When you touch | Read |
+|---|---|
+| the schedule, tags, the production guard | [Cost hygiene](https://github.com/ColoredCow/coloredcow-devops/blob/main/baselines/cost-hygiene.md) item 2.1 |
+| the Lambda's IAM role | [Access and IAM](https://github.com/ColoredCow/coloredcow-devops/blob/main/baselines/access-iam.md) item 2.2: scope the instances it may touch as well as the actions |
+
+For anything else, start from the hub's [baselines index](https://github.com/ColoredCow/coloredcow-devops/blob/main/baselines/README.md#start-here). In a Claude session, the `coloredcow-devops` plugin answers from these pages: `/plugin marketplace add ColoredCow/coloredcow-devops`, then `/plugin install coloredcow-devops@coloredcow-devops`.
+
+**When a change here alters what a standard says, or departs from it, name the item in the PR** (for example "cost hygiene 2.1") and send the lesson the usual way, so the hub page and its [fleet scorecard](https://github.com/ColoredCow/coloredcow-devops/blob/main/fleet/scorecard.md) stay true.
+
 ## 7. DevOps Learnings
 
 This repo is a DevOps spoke of [`ColoredCow/coloredcow-devops`](https://github.com/ColoredCow/coloredcow-devops) — the hub that consolidates what the fleet teaches. Project-specific DevOps learnings (and the patterns harvested up to the hub) live in [`DEVOPS_LEARNINGS.md`](DEVOPS_LEARNINGS.md).
