@@ -102,7 +102,7 @@ https://github.com/ColoredCow/coloredcow-devops/blob/main/fleet/spoke-standards.
 `gh api repos/ColoredCow/coloredcow-devops/contents/fleet/spoke-standards.md -H 'Accept: application/vnd.github.raw'`,
 or ask the `coloredcow-devops` plugin). Follow the pages it names, or say in the PR why not.
 When a change alters or departs from a standard, name the item in the PR (for example "web bot protection 2.5")
-and send the lesson to the hub as section 8, below describes.
+and send the lesson to the hub as this file's learnings section describes.
 
 ---
 
