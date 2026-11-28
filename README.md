@@ -94,7 +94,19 @@ For more detailed instructions, please refer to the `docs/` folder:
 
 ---
 
-## 7. DevOps Learnings
+## 7. DevOps standards
+
+Before DevOps work in this repo, read this repo's section of the DevOps hub's spoke standards:
+https://github.com/ColoredCow/coloredcow-devops/blob/main/fleet/spoke-standards.md#aws-ec2-scheduler
+(private to the ColoredCow GitHub org; in Claude, read it with
+`gh api repos/ColoredCow/coloredcow-devops/contents/fleet/spoke-standards.md -H 'Accept: application/vnd.github.raw'`,
+or ask the `coloredcow-devops` plugin). Follow the pages it names, or say in the PR why not.
+When a change alters or departs from a standard, name the item in the PR (for example "web bot protection 2.5")
+and send the lesson to the hub as this file's learnings section describes.
+
+---
+
+## 8. DevOps Learnings
 
 This repo is a DevOps spoke of [`ColoredCow/coloredcow-devops`](https://github.com/ColoredCow/coloredcow-devops) — the hub that consolidates what the fleet teaches. Project-specific DevOps learnings (and the patterns harvested up to the hub) live in [`DEVOPS_LEARNINGS.md`](DEVOPS_LEARNINGS.md).
 
