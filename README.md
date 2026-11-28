@@ -94,21 +94,15 @@ For more detailed instructions, please refer to the `docs/` folder:
 
 ---
 
-## 7. DevOps standards — read before you change
+## 7. DevOps standards
 
-This repo follows the DevOps hub's standards in [`coloredcow-devops/baselines/`](https://github.com/ColoredCow/coloredcow-devops/tree/main/baselines) (the hub is private to the ColoredCow GitHub org). Lessons flow up from here (section 8, below); the standards flow back down.
-
-**Before working in an area, read its hub page** and follow it, or say in the PR why not:
-
-| When you touch | Read |
-|---|---|
-| the schedule, tags, the production guard | [Cost hygiene](https://github.com/ColoredCow/coloredcow-devops/blob/main/baselines/cost-hygiene.md) item 2.1 |
-| the chat webhook passed to the Lambda | [Secrets](https://github.com/ColoredCow/coloredcow-devops/blob/main/baselines/secrets.md) |
-| the Lambda's IAM role | [Access and IAM](https://github.com/ColoredCow/coloredcow-devops/blob/main/baselines/access-iam.md) item 2.2: scope the instances it may touch as well as the actions |
-
-For anything else, start from the hub's [baselines index](https://github.com/ColoredCow/coloredcow-devops/blob/main/baselines/README.md#start-here). In a Claude session, the `coloredcow-devops` plugin answers from these pages: `/plugin marketplace add ColoredCow/coloredcow-devops`, then `/plugin install coloredcow-devops@coloredcow-devops`.
-
-**When a change here alters what a standard says, or departs from it, name the item in the PR** (for example "cost hygiene 2.1") and send the lesson the usual way, so the hub page and its [fleet scorecard](https://github.com/ColoredCow/coloredcow-devops/blob/main/fleet/scorecard.md) stay true.
+Before DevOps work in this repo, read this repo's section of the DevOps hub's spoke standards:
+https://github.com/ColoredCow/coloredcow-devops/blob/main/fleet/spoke-standards.md#aws-ec2-scheduler
+(private to the ColoredCow GitHub org; in Claude, read it with
+`gh api repos/ColoredCow/coloredcow-devops/contents/fleet/spoke-standards.md -H 'Accept: application/vnd.github.raw'`,
+or ask the `coloredcow-devops` plugin). Follow the pages it names, or say in the PR why not.
+When a change alters or departs from a standard, name the item in the PR (for example "web bot protection 2.5")
+and send the lesson to the hub as section 8, below describes.
 
 ---
 
